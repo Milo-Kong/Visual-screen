@@ -1,0 +1,58 @@
+[
+    {
+        "name": "张家湾设计小镇",
+        "companyCount": 312,
+        "productionValue": "21543.28",
+        "taxIncome": "8421.77",
+        "growthIndex": "97%"
+    },
+    {
+        "name": "国际网络安全产业园",
+        "companyCount": 458,
+        "productionValue": "28350.12",
+        "taxIncome": "12143.66",
+        "growthIndex": "103%"
+    },
+    {
+        "name": "医药健康产业集聚区",
+        "companyCount": 267,
+        "productionValue": "16520.54",
+        "taxIncome": "9543.33",
+        "growthIndex": "88%"
+    },
+    {
+        "name": "国际种业科技园区",
+        "companyCount": 394,
+        "productionValue": "24211.98",
+        "taxIncome": "10788.64",
+        "growthIndex": "99%"
+    },
+    {
+        "name": "永乐开发区",
+        "companyCount": 187,
+        "productionValue": "9123.47",
+        "taxIncome": "3245.91",
+        "growthIndex": "85%"
+    },
+    {
+        "name": "现代制造产业园",
+        "companyCount": 421,
+        "productionValue": "27564.32",
+        "taxIncome": "13345.23",
+        "growthIndex": "110%"
+    },
+    {
+        "name": "国际数字经济示范区",
+        "companyCount": 356,
+        "productionValue": "19876.45",
+        "taxIncome": "8821.56",
+        "growthIndex": "95%"
+    },
+    {
+        "name": "国际文化创意园",
+        "companyCount": 289,
+        "productionValue": "15789.11",
+        "taxIncome": "6432.78",
+        "growthIndex": "90%"
+    }
+]

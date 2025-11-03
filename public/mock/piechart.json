@@ -1,0 +1,22 @@
+[
+    {
+        "name": "科技类",
+        "value": 120,
+        "percentage": "30%"
+    },
+    {
+        "name": "制造业",
+        "value": 80,
+        "percentage": "20%"
+    },
+    {
+        "name": "零售业",
+        "value": 150,
+        "percentage": "37.5%"
+    },
+    {
+        "name": "其他",
+        "value": 50,
+        "percentage": "12.5%"
+    }
+]
