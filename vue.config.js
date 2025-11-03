@@ -3,8 +3,8 @@ module.exports = {
     productionSourceMap: false,
     publicPath: process.env.NODE_ENV === 'production' ? process.env.DEPLOY_PATH : '/',
     devServer: {
-        port: 8000,
-     
+        port: 8989,
+        open:true,
         proxy: {
             '/api': {
                 target: 'https://vr.jzhu.cn', // 只到域名+端口
