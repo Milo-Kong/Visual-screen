@@ -26,7 +26,7 @@ export default {
         async loadChartData () {
             try {
                 // 注意：public 下的文件用 /mock 路径访问
-                const res = await axios.get('/mock/piechart.json');
+                const res = await axios.get(`${process.env.BASE_URL}mock/piechart.json`);
                 this.chartData = res.data;
                 this.initChart(); // 数据加载后再初始化图表
             } catch (error) {

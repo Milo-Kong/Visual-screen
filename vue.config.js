@@ -7,15 +7,16 @@ module.exports = {
         open:true,
         proxy: {
             '/api': {
-                target: 'https://vr.jzhu.cn', // 只到域名+端口
+                target: 'https://vr.jzhu.cn', 
                 changeOrigin: true,
-                pathRewrite: { '^/api': '/api' } // 自动加上 /chinaums_apply/api
+                pathRewrite: { '^/api': '/api' }
             }
         }
     },
     css: {
         loaderOptions: {
             scss: {
+                prependData: `@import "@/common/css/config.scss";`
             }
         }
     },

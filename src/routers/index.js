@@ -1,26 +1,28 @@
 import Vue from 'vue'
-import Router from 'vue-router'
-import Home from '@/views/home.vue'
-import Login from '@/views/login.vue'
+import VueRouter from 'vue-router'
 
-Vue.use(Router)
+Vue.use(VueRouter)
+const routes = [
+    {
+        path: '/home',
+        name: 'home',
+        component: () => import('../views/home.vue'),
+        meta: { title: '大屏动效' } // 添加 meta.title
+    },
+]
 
-export default new Router({
-    mode: 'history', // 或者改成 'hash' 模式
-    routes: [
-        {
-            path: '/',
-            redirect: '/home' // ✅ 默认进入 home 页面
-        },
-        {
-            path: '/home',
-            name: 'Home',
-            component: Home
-        },
-        {
-            path: '/login',
-            name: 'Login',
-            component: Login
-        }
-    ]
+const router = new VueRouter({
+    mode: 'history',
+    base: process.env.BASE_URL,
+    routes
 })
+
+// 路由守卫
+router.beforeEach((to, from, next) => {
+    if (to.meta && to.meta.title) {
+        document.title = to.meta.title
+    }
+    next()
+})
+
+export default router

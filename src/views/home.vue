@@ -3,19 +3,35 @@
         <div class="wrap" ref="editor">
             <!-- 顶部背景 -->
             <div class="top"></div>
-            <!-- 图表区域 -->
-            <div class="chart-section">
-                <div class="charts-wrapper">
-                    <!-- 柱状图 + 折线图 -->
+
+            <!-- 主体布局 -->
+            <div class="main-layout">
+                <!-- 左侧 -->
+                <div class="left-column">
+                    <!-- 左上柱状图 + 折线图 -->
                     <div class="chart-item">
-                        <BarLineChart :chartData="chartData" />
+                        <BarLineChart />
                     </div>
-                    <!-- 饼图 -->
-                    <div class="chart-item">
-                        <PieChart :chartData="chartData" />
-                    </div>
+                    <!-- 左下AreaStatus -->
                     <div class="chart-item">
                         <AreaStatus />
+                    </div>
+                </div>
+
+                <!-- 中间竖排 StatsBottom + Dashbord -->
+                <div class="middle-column">
+                    <div class="chart-item">
+                        <Dashbord />
+                    </div>
+                    <div class="chart-item">
+                        <StatsBottom />
+                    </div>
+                </div>
+
+                <!-- 右侧饼图 -->
+                <div class="right-column">
+                    <div class="chart-item">
+                        <PieChart />
                     </div>
                 </div>
             </div>
@@ -30,24 +46,18 @@
 import BarLineChart from '../components/BarLineChart'
 import PieChart from '../components/PieChart'
 import AreaStatus from '../components/AreaStatus'
+import StatsBottom from '../components/StatsBottom'
+import Dashbord from '../components/Dashbord'
 
 export default {
     name: 'Home',
     components: {
         BarLineChart,
         PieChart,
-        AreaStatus
+        AreaStatus,
+        StatsBottom,
+        Dashbord
     },
-    data () {
-        return {
-            chartData: [
-                { name: '设计小镇智慧园', value: 531, percentage: '18%' },
-                { name: '张家湾设计小镇', value: 820, percentage: '28%' },
-                { name: '方和正园', value: 650, percentage: '22%' },
-                { name: '其他', value: 950, percentage: '32%' }
-            ]
-        };
-    }
 }
 </script>
 
@@ -58,6 +68,8 @@ export default {
     top: 0;
     width: 100%;
     height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
 
     .wrap {
         transform-origin: 0px 0px 0px;
@@ -79,26 +91,47 @@ export default {
             background-position: 65% 0;
         }
 
-        .chart-section {
+        .main-layout {
             position: absolute;
             top: 160px;
             left: 100px;
             width: calc(100% - 200px);
             display: flex;
-        }
-
-        .charts-wrapper {
-            display: flex;
             gap: 40px;
-        }
 
-        .chart-item {
-            width: 520px;
-            height: 400px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 16px;
+            .left-column,
+            .middle-column,
+            .right-column {
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .left-column {
+                flex: 1;
+            }
+
+            .middle-column {
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                gap: 20px;
+                width: 540px; // 可以根据需求调整宽度
+            }
+
+            .right-column {
+                flex: 1;
+                align-items: flex-start;
+            }
+
+            .chart-item {
+                width: 520px;
+                height: 400px;
+                background: rgba(255, 255, 255, 0.05);
+                border-radius: 8px;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                padding: 16px;
+            }
         }
 
         .divider {

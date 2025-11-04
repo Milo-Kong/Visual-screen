@@ -62,7 +62,7 @@ export default {
         async fetchData () {
             try {
                 // 这里请求本地的 JSON 文件（放在 public/mock/ 目录下）
-                const res = await axios.get('/mock/area.json');
+                const res = await axios.get(`${process.env.BASE_URL}mock/area.json`);
                 this.listData = res.data;
             } catch (error) {
                 console.error('❌ 加载本地 JSON 失败:', error);
