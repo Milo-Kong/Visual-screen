@@ -1007,6 +1007,11 @@
   "resolved" "https://registry.npmjs.org/@parcel/watcher-darwin-arm64/-/watcher-darwin-arm64-2.5.1.tgz"
   "version" "2.5.1"
 
+"@parcel/watcher-darwin-x64@2.5.1":
+  "integrity" "sha512-1ZXDthrnNmwv10A0/3AJNZ9JGlzrF82i3gNQcWOzd7nJ8aj+ILyW1MTxVk35Db0u91oD5Nlk9MBiujMlwmeXZg=="
+  "resolved" "https://registry.npmjs.org/@parcel/watcher-darwin-x64/-/watcher-darwin-x64-2.5.1.tgz"
+  "version" "2.5.1"
+
 "@parcel/watcher@^2.4.1":
   "integrity" "sha512-dfUnCxiN9H4ap84DvD2ubjw+3vUNpstxa0TneY/Paat8a3R4uQZDLSvWjmznAY/DoahqTHl9V46HF/Zs3F29pg=="
   "resolved" "https://registry.npmjs.org/@parcel/watcher/-/watcher-2.5.1.tgz"
@@ -1849,6 +1854,14 @@
     "json-schema-traverse" "^1.0.0"
     "require-from-string" "^2.0.2"
 
+"animation@^0.1.3":
+  "integrity" "sha512-lDxVxJV6YA0JRvBJovS14KcnZmPmI451gD2a5e4a75rAtAQbNRs6TPpjgonXGOYR9dO7qY4V6ipcW6tu2frHSg=="
+  "resolved" "https://registry.npmjs.org/animation/-/animation-0.1.3.tgz"
+  "version" "0.1.3"
+  dependencies:
+    "ms" ">= 0.1.0"
+    "request-animation-frame" ">= 0.1.0"
+
 "ansi-colors@^4.1.1":
   "integrity" "sha512-/6w/C21Pm1A7aZitlI5Ni/2J6FFQN8i1Cvz3kHABAAbw93v/NlvKdVOqz7CCWz/3iv/JplRSEEZ83XION15ovw=="
   "resolved" "https://registry.npmjs.org/ansi-colors/-/ansi-colors-4.1.3.tgz"
@@ -2528,7 +2541,7 @@
   "resolved" "https://registry.npmjs.org/css-declaration-sorter/-/css-declaration-sorter-6.4.1.tgz"
   "version" "6.4.1"
 
-"css-loader@*", "css-loader@^6.5.0":
+"css-loader@^6.5.0":
   "integrity" "sha512-CTJ+AEQJjq5NzLga5pE39qdiSV56F8ywCIsqNIRF0r7BDgWsN25aazToqAFg7ZrtA/U016xudB3ffgweORxX7g=="
   "resolved" "https://registry.npmjs.org/css-loader/-/css-loader-6.11.0.tgz"
   "version" "6.11.0"
@@ -4356,7 +4369,7 @@
   "resolved" "https://registry.npmjs.org/mrmime/-/mrmime-2.0.1.tgz"
   "version" "2.0.1"
 
-"ms@^2.1.3", "ms@2.1.3":
+"ms@^2.1.3", "ms@>= 0.1.0", "ms@2.1.3":
   "integrity" "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="
   "resolved" "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz"
   "version" "2.1.3"
@@ -5240,6 +5253,11 @@
     "htmlparser2" "^6.1.0"
     "lodash" "^4.17.21"
     "strip-ansi" "^6.0.1"
+
+"request-animation-frame@>= 0.1.0":
+  "integrity" "sha512-FaRKSMU6wZAeXU6eG25JkRbzFOEBiqZEiVJj6bmepuuz0tr9o6aGld9CZh1iwMRAW47F3GNeHbLrcYmm7/XRYg=="
+  "resolved" "https://registry.npmjs.org/request-animation-frame/-/request-animation-frame-0.1.1.tgz"
+  "version" "0.1.1"
 
 "require-directory@^2.1.1":
   "integrity" "sha512-fGxEI7+wsG9xrvdjsrlmL22OMTTiHRwAMroiEeMgq8gzoLC/PQr7RsRDSTLUg/bZAZtF+TVIkHc6/4RIKrui+Q=="
@@ -6253,7 +6271,7 @@
   "resolved" "https://registry.npmjs.org/webpack-virtual-modules/-/webpack-virtual-modules-0.4.6.tgz"
   "version" "0.4.6"
 
-"webpack@^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0", "webpack@^3.0.0 || ^4.1.0 || ^5.0.0-0", "webpack@^4.0.0 || ^5.0.0", "webpack@^4.1.0 || ^5.0.0-0", "webpack@^4.27.0 || ^5.0.0", "webpack@^4.36.0 || ^5.0.0", "webpack@^4.37.0 || ^5.0.0", "webpack@^5.0.0", "webpack@^5.1.0", "webpack@^5.20.0", "webpack@^5.54.0", "webpack@>=2":
+"webpack@^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0", "webpack@^4.0.0 || ^5.0.0", "webpack@^4.1.0 || ^5.0.0-0", "webpack@^4.27.0 || ^5.0.0", "webpack@^4.36.0 || ^5.0.0", "webpack@^4.37.0 || ^5.0.0", "webpack@^5.0.0", "webpack@^5.1.0", "webpack@^5.20.0", "webpack@^5.54.0", "webpack@>=2":
   "integrity" "sha512-7h/weGm9d/ywQ6qzJ+Xy+r9n/3qgp/thalBbpOi5i223dPXKi04IBtqPN9nTd+jBc7QKfvDbaBnFipYp4sJAUQ=="
   "resolved" "https://registry.npmjs.org/webpack/-/webpack-5.102.1.tgz"
   "version" "5.102.1"

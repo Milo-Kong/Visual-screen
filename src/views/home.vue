@@ -24,7 +24,8 @@
                         <Dashbord />
                     </div>
                     <div class="chart-item">
-                        <StatsBottom />
+                        <!-- <Progress /> -->
+                         <StatsBottom />
                     </div>
                 </div>
 
@@ -48,7 +49,7 @@ import PieChart from '../components/PieChart'
 import AreaStatus from '../components/AreaStatus'
 import StatsBottom from '../components/StatsBottom'
 import Dashbord from '../components/Dashbord'
-
+import Progress from '../components/Progress'
 export default {
     name: 'Home',
     components: {
@@ -56,7 +57,7 @@ export default {
         PieChart,
         AreaStatus,
         StatsBottom,
-        Dashbord
+        Dashbord, Progress
     },
 }
 </script>

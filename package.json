@@ -10,6 +10,7 @@
     "build:pre": "vue-cli-service build --mode pre"
   },
   "dependencies": {
+    "animate.css": "^4.1.1",
     "axios": "^1.13.1",
     "core-js": "^3.8.3",
     "echarts": "^6.0.0",
